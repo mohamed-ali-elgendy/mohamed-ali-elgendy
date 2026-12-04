@@ -12,6 +12,7 @@
 |---|---|
 | [RFM Segmentation for Refrigerator Placement](https://github.com/mohamed-ali-elgendy/rfm-customer-segmentation) | Python · pandas · RFM |
 | [Kafr El-Sheikh Governorate Dashboard](https://github.com/mohamed-ali-elgendy/kafr-el-sheikh-governorate-dashboard) | Python · MySQL · Power Query · Power BI |
+| [Commercial Sales Intelligence Dashboard](https://github.com/mohamed-ali-elgendy/commercial-sales-dashboard) | Power BI · DAX · Power Query |
 | [MTA Daily Ridership Dashboard](https://github.com/mohamed-ali-elgendy/mta-ridership-dashboard) | Power BI · DAX · Power Query |
 | [Power BI Dashboards](https://github.com/mohamed-ali-elgendy/power-bi-dashboards) | Power BI · Data modelling |
 | [Text Emotion → Emoji Classifier](https://github.com/mohamed-ali-elgendy/text-emotion-to-emoji) | Python · TensorFlow · NLP |
