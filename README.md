@@ -11,7 +11,6 @@
 | Project | Stack |
 |---|---|
 | [RFM Segmentation for Refrigerator Placement](https://github.com/mohamed-ali-elgendy/rfm-customer-segmentation) | Python · pandas · RFM |
-| [Khotwa — MySQL ⇄ SQL Server Sync](https://github.com/mohamed-ali-elgendy/khotwa-database-sync) | MySQL · T-SQL · Triggers · ETL |
 | [Kafr El-Sheikh Governorate Dashboard](https://github.com/mohamed-ali-elgendy/kafr-el-sheikh-governorate-dashboard) | Python · MySQL · Power Query · Power BI |
 | [MTA Daily Ridership Dashboard](https://github.com/mohamed-ali-elgendy/mta-ridership-dashboard) | Power BI · DAX · Power Query |
 | [Power BI Dashboards](https://github.com/mohamed-ali-elgendy/power-bi-dashboards) | Power BI · Data modelling |
